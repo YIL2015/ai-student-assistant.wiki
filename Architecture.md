@@ -44,7 +44,7 @@ L'architecture suit la proposition du professeur :
 | **Serveur MCP** (`mcp-server/server.py`) | Fournit les outils appelés par le modèle. Une boucle de fond synchronise Moodle toutes les 15 min et envoie les notifications. | ✅ prototype |
 | **Backend API** | Stocke rappels, agendas, difficultés, exercices | ⏳ à faire (un faux backend sert aux tests) |
 | **Base de données** PostgreSQL | Persistance | ⏳ |
-| **Robot** Raspberry Pi | Interface vocale et visuelle | 🟡 Raspberry configuré (US-97) |
+| **Robot** Raspberry Pi | Interface vocale et visuelle | 🟡 Raspberry configuré (ancienne US-97) |
 
 ## Outils MCP exposés
 

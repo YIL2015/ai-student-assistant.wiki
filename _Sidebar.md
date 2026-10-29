@@ -23,3 +23,5 @@
 
 **4. Proposition**
 - [[Améliorations proposées|Améliorations-proposées]]
+- [[Analyse du backlog|Analyse-du-backlog]]
+- [[Backlog actuel|Backlog-actuel]]

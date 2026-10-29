@@ -1,44 +1,48 @@
 # Sprints
 
+> Les numéros d'US suivent le [[backlog proposé|Backlog]]. Les « anciennes US » sont celles du [[Backlog actuel|Backlog-actuel]].
+
 | Sprint | Dates | Objectif | État |
 |---|---|---|---|
 | Sprint 1 | → 05/10 | Analyse : description, backlog, epics | ✅ |
-| Sprint 2 | 06/10 → 19/10 | Socle IA : Open WebUI, LLM, comportement pédagogique, supports | ✅ terminé (à clôturer) |
-| Sprint 3 | 20/10 → 11/11 | *(proposition ci-dessous)* | 🔄 en cours, **mais vide dans le Project** |
-| Sprint 4 | 11/11 → 25/11 | À planifier | ⏳ |
-| Sprint 5 | 25/11 → 09/12 | À planifier | ⏳ |
+| Sprint 2 | 06/10 → 19/10 | Socle IA : Open WebUI, LLM, comportement pédagogique, supports | ✅ terminé (à clôturer dans le Project) |
+| Sprint 3 | 20/10 → 11/11 | Un tuteur fiable qui cite ses sources + rappels manuels | 🔄 en cours (**vide dans le Project**) |
+| Sprint 4 | 11/11 → 25/11 | Exercices, difficultés, Moodle + notifications, robot qui parle, une identité par étudiant | ⏳ |
+| Sprint 5 | 25/11 → 09/12 | Lacunes, robot (écran + LEDs), finitions et démo | ⏳ |
 
 ---
 
 ## Sprint 2 — bilan
 
-**Objectif :** avoir un assistant pédagogique utilisable dans Open WebUI avec les supports du cours.
+**Objectif :** un assistant pédagogique utilisable dans Open WebUI avec les supports du cours.
 
-| Résultat | US |
-|---|---|
-| ✅ Done (9) | US-01, US-02, US-03, US-04, US-08, US-10, US-11, US-19, US-20 |
-| ✅ Done hors sprint | US-97 (Raspberry Pi configuré) |
-| 🔍 In review (2) | US-15, US-16 |
-| ↪️ Non terminées (20) | US-05, 06, 07, 09, 12, 13, 14, 17, 18, 78 à 88 |
+| Résultat | Anciennes US | Dans le backlog proposé |
+|---|---|---|
+| ✅ Done (9) | 1, 2, 3, 4, 8, 10, 11, 19, 20 | US-01 (TT), US-02, US-03, US-04, US-07, US-08, US-09 |
+| ✅ Done hors sprint | 97 (Raspberry Pi configuré) | TT de US-31 |
+| 🔍 In review (2) | 15, 16 | US-01, US-02 |
+| ↪️ Non terminées (20) | 5, 6, 7, 9, 12, 13, 14, 17, 18, 78 à 88 | Réparties dans les Sprints 3 à 5 ou en « Plus tard » |
 
 **Rétrospective proposée**
 - 👍 Le socle fonctionne : Open WebUI, le LLM et le prompt pédagogique sont en place.
-- 👎 Trop d'US engagées (31) pour 2 semaines ; 14 US n'avaient pas de responsable.
+- 👎 Trop d'US engagées (31) pour 2 semaines, et 14 d'entre elles n'avaient pas de responsable.
 - 🔧 Action : n'engager que des US **assignées et estimées** (voir la Definition of Ready dans [[Backlog]]).
 
 ---
 
-## Sprint 3 — proposition
+## Plan proposé pour les Sprints 3 à 5
 
-**Objectif :** un assistant qui **cite ses sources**, **gère les rappels** (manuels + Moodle) et parle à un **vrai backend**.
-
-| Priorité | US | Pourquoi maintenant |
+| Sprint | US | Pourquoi dans cet ordre |
 |---|---|---|
-| 1 | US-15, US-16 (finir la review) | Presque finies |
-| 2 | US-05, US-07 | Erreurs et hors-sujet : visibles en démo |
-| 3 | US-13, US-14 | RAG : rechercher et citer les sources |
-| 4 | US-83, US-88 | API IA + gestion des erreurs : base du backend |
-| 5 | US-102, US-103, US-106, US-114 | Rappels : le prototype MCP existe déjà |
-| 6 | US-99 | Documenter l'installation (pour les professeurs) |
+| **Sprint 3** | [US-01](User-Stories#us-01), [US-02](User-Stories#us-02), [US-03](User-Stories#us-03), [US-05](User-Stories#us-05), [US-06](User-Stories#us-06), [US-10](User-Stories#us-10), [US-11](User-Stories#us-11), [US-21](User-Stories#us-21), [US-22](User-Stories#us-22) | D'abord un tuteur fiable : c'est le cœur du projet. Les rappels manuels sont déjà prototypés. |
+| **Sprint 4** | [US-12](User-Stories#us-12), [US-13](User-Stories#us-13), [US-14](User-Stories#us-14), [US-17](User-Stories#us-17), [US-23](User-Stories#us-23), [US-24](User-Stories#us-24), [US-31](User-Stories#us-31), [US-37](User-Stories#us-37), [US-38](User-Stories#us-38) | US-37/38 sont nécessaires avant d'ouvrir Moodle à plusieurs étudiants. Le robot commence tôt, car le matériel prend du temps. |
+| **Sprint 5** | [US-07](User-Stories#us-07), [US-08](User-Stories#us-08), [US-09](User-Stories#us-09), [US-18](User-Stories#us-18), [US-32](User-Stories#us-32), [US-33](User-Stories#us-33) | Finitions plus légères, pour garder du temps pour la démo. |
 
-Les autres US non terminées retournent dans le Backlog et seront revues au Sprint 4.
+**Répartition possible (5 personnes) :**
+- tuteur et RAG (epics 1-2) ;
+- exercices et lacunes (epics 3-4) ;
+- rappels et Moodle (epic 5) ;
+- robot (epic 7) ;
+- sécurité et identité (epic 9).
+
+Chacun choisit sa **US perso** dans son domaine.

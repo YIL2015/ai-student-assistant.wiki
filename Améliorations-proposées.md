@@ -2,6 +2,8 @@
 
 Cette liste relève ce qui pose problème dans le dépôt de l'équipe ([4B-cycle/T3042-projet-integration](https://github.com/4B-cycle/T3042-projet-integration)) et propose une correction pour chaque point. **Rien n'a été modifié dans le dépôt de l'équipe** : tout reste à valider en groupe.
 
+Les numéros d'US cités ici sont ceux du [[Backlog actuel|Backlog-actuel]].
+
 Légende : 🔴 visible tout de suite par les professeurs · 🟠 important · 🟢 confort
 
 ## A. Contradictions à trancher (décision du groupe)
@@ -58,8 +60,20 @@ Légende : 🔴 visible tout de suite par les professeurs · 🟠 important · �
 | E3 🟠 | Secrets | `.gitignore` (`.env`, `.venv`, `__pycache__`) + `.env.example` |
 | E4 🟢 | Pas de branche protégée | `main` protégée, merge par Pull Request relue |
 
+## F. Contenu des epics et des US
+
+| # | Problème | Proposition |
+|---|---|---|
+| F1 🔴 | 118 US pour environ 3 sprints restants ; presque tout le Sprint 2 en priorité 8 | MVP de 25 US → [[Backlog]] |
+| F2 🔴 | 26 US techniques (« en tant que développeur / système ») | Devenues des TT ou des critères de la Definition of Done |
+| F3 🟠 | Doublons (US-65 = US-97, etc.) et epics 6 et 8 qui se recoupent | 16 epics → 9, 118 US → 40 |
+| F4 🟠 | Import Moodle, LEDs, sécurité, identité absents du backlog | 6 nouvelles US |
+| F5 🟠 | US sans critères testables | Given/When/Then + cas d'erreur pour chaque US du MVP → [[User Stories|User-Stories]] |
+
+Détail et correspondance ancienne → nouvelle US : [[Analyse du backlog|Analyse-du-backlog]].
+
 ## Ordre conseillé
 
-1. 🔴 Points visibles : D1, D2, B1, B2, C1, E1, A1, A2 (environ 1 soirée à 2).
-2. 🟠 Qualité du backlog : C2, C3, B4 à B8.
+1. 🔴 Points visibles : D1, D2, B1, B2, C1, E1, A1, A2, F1 (environ 1 soirée à 2).
+2. 🟠 Qualité du backlog : F2 à F5, C2, C3, B4 à B8.
 3. 🟢 Confort : B9, C5, E4.

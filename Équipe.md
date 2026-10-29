@@ -1,6 +1,6 @@
 # Équipe — G5 Agent IA
 
-| Membre (GitHub) | Rôle | US terminées / en review | US en cours | US perso détaillée |
+| Membre (GitHub) | Rôle | US terminées / en review *(anciens numéros)* | US en cours *(anciens numéros)* | US perso détaillée |
 |---|---|---|---|---|
 | @YIL2015 | *à compléter* | US-01, US-02, US-03 | Epic 16 (rappels, prototype MCP) | *à choisir* |
 | @NSJ25 | *à compléter* | US-04, US-10, US-11, US-20, US-97 | — | *à choisir* |

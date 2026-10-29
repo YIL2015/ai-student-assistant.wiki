@@ -11,7 +11,7 @@
 |---|---|
 | Comprendre le projet en 2 minutes | [[Présentation du projet|Présentation-du-projet]] |
 | Voir le backlog et l'avancement | [[Backlog]] · [GitHub Project](https://github.com/users/4B-cycle/projects/1) |
-| Lire toutes les User Stories | [[User Stories|User-Stories]] |
+| Lire toutes les User Stories | [[User Stories|User-Stories]] · [[pourquoi ce backlog ?|Analyse-du-backlog]] |
 | Voir le modèle d'US et des exemples complets | [[Modèle de User Story|Modèle-de-User-Story]] |
 | Savoir ce qui a été fait à chaque sprint | [[Sprints]] |
 | Comprendre l'architecture et les choix | [[Architecture]] · [[Choix techniques|Choix-techniques]] |
@@ -22,7 +22,7 @@
 
 | Indicateur | Valeur |
 |---|---|
-| User Stories | 118 (16 epics) |
-| Done / In review | 10 / 2 |
+| User Stories | 40 proposées en 9 epics, dont 25 MVP (avant : 118 en 16 epics) |
+| Avancement du MVP | 1 Done · 1 en review · 6 en partie · 7 prototypées |
 | Sprint en cours | Sprint 3 (20/10 → 11/11) |
 | Démo disponible | Open WebUI + modèle « Assistant Etudiant » + serveur MCP (rappels, Moodle, exercices) |
