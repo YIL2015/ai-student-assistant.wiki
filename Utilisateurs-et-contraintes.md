@@ -18,5 +18,4 @@
 | Infrastructure | Open WebUI de l'EPHEC : pas de droits admin au départ | On teste en local, puis on reproduit la configuration sur `oui.ephec.be` |
 | Budget | Gratuit ou presque | LLM fourni par le professeur / offres gratuites ; ntfy gratuit |
 | Données | Données d'étudiants (RGPD) | Aucun nom ni matricule demandé ; URL Moodle traitée comme un secret |
-| Temps | Un quadrimestre, sprints de 2 semaines | MVP défini dans [[Présentation du projet|Présentation-du-projet]] |
 | Matériel | Raspberry Pi + composants simples | Le robot appelle le serveur par le réseau ; il ne fait pas tourner le LLM |
