@@ -1,4 +1,4 @@
-**🤖 AI Student Assistant**
+** AI Student Assistant**
 
 - [[Accueil|Home]]
 
