@@ -7,7 +7,7 @@ L'architecture suit la proposition du professeur :
 - le RAG intégré à l'orchestrateur.
 
 ```text
-        👤 Étudiant
+         Étudiant
    (navigateur / téléphone / robot)
               │
               ▼
@@ -30,7 +30,7 @@ L'architecture suit la proposition du professeur :
              ▲
              │ Wi-Fi
    ┌──────────────────────┐
-   │ 🤖 Robot Raspberry Pi│  micro · haut-parleur · écran · LEDs
+   │  Robot Raspberry Pi│  micro · haut-parleur · écran · LEDs
    └──────────────────────┘
 ```
 
