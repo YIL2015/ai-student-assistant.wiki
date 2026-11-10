@@ -34,4 +34,3 @@ Un étudiant jongle entre plusieurs cours, des dizaines de deadlines sur Moodle 
 |  Robot | 10 Station Raspberry Pi |
 |  Socle | 11 Utilisateurs · 12 Interface · 13 Backend / API · 14 Tests · 15 Déploiement et documentation |
 
-Détail : [[Backlog]].
