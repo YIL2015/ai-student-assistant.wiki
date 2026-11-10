@@ -22,7 +22,7 @@
 | M5 | Le même rappel passe à 20 h | Nouvelle notification (palier 24 h) |
 | M6 | Rappel à 1,5 h | Notification (palier 2 h), puis plus rien |
 
-Ces tests ont été passés le 29/10/2026 sur le prototype.
+
 
 ## 3. À automatiser
 
