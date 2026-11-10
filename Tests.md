@@ -23,8 +23,3 @@
 | M6 | Rappel à 1,5 h | Notification (palier 2 h), puis plus rien |
 
 
-
-## 3. À automatiser
-
-- Tests `pytest` des fonctions `lire_agenda_ical`, `synchroniser_agenda` et `notifier_rappels_proches`.
-- Un jeu de questions de référence pour évaluer les réponses de l'IA (TT de US-02).
