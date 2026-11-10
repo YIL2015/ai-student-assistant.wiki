@@ -8,7 +8,7 @@ L'architecture suit la proposition du professeur :
 
 ```text
          Étudiant
-   (navigateur / téléphone / robot)
+   (navigateur  / robot)
               │
               ▼
    ┌──────────────────────┐       ┌────────────────────────────┐
